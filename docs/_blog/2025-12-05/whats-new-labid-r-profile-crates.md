@@ -1,6 +1,6 @@
 ---
 title:  "What's new: FAIR data management use case, R package, Profile Crate tool"
-author: ["Eli Chadwick"]
+contributors: ["Eli Chadwick"]
 date: 2025-12-05
 related_pages:
     use_cases: [labid, dataplant, nf-prov] # should match items in pages/use_cases

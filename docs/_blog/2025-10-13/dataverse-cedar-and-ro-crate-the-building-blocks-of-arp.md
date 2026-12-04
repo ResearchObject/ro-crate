@@ -1,6 +1,6 @@
 ---
 title:  "Dataverse, CEDAR and RO-Crate: The building blocks of ARP, the federated research data repository of Hungary"
-author: ["Balázs E. Pataki"]
+contributors: ["Balázs E. Pataki"]
 email: "pataki@sztaki.hu"
 date: 2025-10-13
 related_pages:

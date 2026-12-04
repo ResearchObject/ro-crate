@@ -1,6 +1,6 @@
 ---
 title:  "RO-Crate at the 4th BioHackathon Germany"
-author: ["Phil Reed"]
+contributors: ["Phil Reed"]
 date: 2025-12-17
 ---
 

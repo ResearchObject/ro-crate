@@ -1,6 +1,6 @@
 ---
 title:  "RO-Crate and WorkflowHub at the European Galaxy Days 2025"
-author: ["Eli Chadwick"]
+contributors: ["Eli Chadwick"]
 date: 2025-10-09
 related_pages:
     use_cases: [galaxy, rexafs, wfexs, workflowhub] # should match items in pages/use_cases

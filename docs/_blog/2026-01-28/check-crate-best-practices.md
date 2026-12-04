@@ -1,6 +1,6 @@
 ---
 title:  "How I check an RO-Crate follows best practices"
-author: ["Eli Chadwick"]
+contributors: ["Eli Chadwick"]
 date: 2026-01-28
 related_pages:
     use_cases: [] # should match items in pages/use_cases
