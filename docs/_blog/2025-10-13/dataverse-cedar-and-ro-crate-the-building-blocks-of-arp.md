@@ -1,6 +1,6 @@
 ---
 title:  "Dataverse, CEDAR and RO-Crate: The building blocks of ARP, the federated research data repository of Hungary"
-author: ["Balázs E. Pataki"]
+contributors: ["Balázs E. Pataki"]
 email: "pataki@sztaki.hu"
 date: 2025-10-13
 related_pages:
@@ -16,11 +16,7 @@ collects data from its own Dataverse repository as well as other institutional d
 Hungary to establish a European Open Science Cloud (EOSC)-compliant research
 infrastructure.
 
-<img src="arp_services_en.png"
-alt="ARP is built integrating Dataverse with added RO-Crate authoring capabilities via AROMA, CEDAR as the schema registry, and a custom search engine based on a a knowledge graph collecting RO-Crate data from ARP and data of other datasets from various Hungarian data repositories"
-title="ARP core services"
-style="width:30%; max-width:800px; display:block; margin:auto;">
-<figcaption style="text-align:center; margin-bottom: 10px;">ARP core services</figcaption>
+{% include image.html file="arp_services_en.png" alt="ARP is built integrating Dataverse with added RO-Crate authoring capabilities via AROMA, CEDAR as the schema registry, and a custom search engine based on a a knowledge graph collecting RO-Crate data from ARP and data of other datasets from various Hungarian data repositories" caption="ARP core services" max-width="50%" %}
 
 ARP is built around [Harvard's Dataverse](https://dataverse.org/). However, we found that to make ARP truly multidisciplinary,
 research communities need the ability to easily author and publish metadata schemas relevant
@@ -58,5 +54,3 @@ Dataverse community.
     allowfullscreen>
   </iframe>
 </div>
-
-

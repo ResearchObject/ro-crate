@@ -1,6 +1,6 @@
 ---
 title:  "Announcing RO-Crate 1.3"
-author: ["Eli Chadwick"]
+contributors: ["Eli Chadwick"]
 date: 2026-06-23
 ---
 

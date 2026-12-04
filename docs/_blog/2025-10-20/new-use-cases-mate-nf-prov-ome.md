@@ -1,6 +1,6 @@
 ---
 title:  "New RO-Crate use cases in geoscience, bioimaging, and workflow execution"
-author: ["Eli Chadwick"]
+contributors: ["Eli Chadwick"]
 date: 2025-10-20
 related_pages:
     use_cases: [MATE, nf-prov, ome] # should match items in pages/use_cases
