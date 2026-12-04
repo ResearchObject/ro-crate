@@ -12,13 +12,13 @@ The [European Galaxy Days](https://galaxyproject.org/events/2025-10-01-egd2025/)
 
 Galaxy can import and export RO-Crates for both regular datasets (following the base RO-Crate specification) and workflow executions (following the [Workflow Run Crate](https://www.researchobject.org/workflow-run-crate/profiles/workflow_run_crate/) profile). The [European Galaxy instance](https://usegalaxy.eu) uses RO-Crate as its export format by default, including when publishing data and workflow executions to Zenodo and other RDM repositories.
 
-{% include image.html src="galaxy_export_ro_crate.png" caption="A workflow invocation can be exported from Galaxy using the Workflow Run RO-Crate format." alt="Screenshot of a Galaxy workflow invocation with the Export tab selected. Workflow Run RO-Crate is selected as the output format." %}
+{% include image.html file="galaxy_export_ro_crate.png" caption="A workflow invocation can be exported from Galaxy using the Workflow Run RO-Crate format." alt="Screenshot of a Galaxy workflow invocation with the Export tab selected. Workflow Run RO-Crate is selected as the output format." %}
 
 Galaxy has two-way integration with [WorkflowHub]({{baseurl}}{% link pages/use_cases/workflowhub.md %}), a registry for describing, sharing and publishing scientific computational workflows. This means that:
 * a Galaxy user can import a WorkflowHub workflow within the Galaxy interface
 * a WorkflowHub user can click a button in the WorkflowHub interface to launch a Galaxy workflow in an instance that has the necessary tools installed.
 
-{% include image.html src="galaxy_wfh_integration.png" caption="Two-way integration between Galaxy and WorkflowHub" alt="Two screenshots, the first shows the Galaxy workflow import page configured to import from WorkflowHub, the second shows a WorkflowHub workflow page with a 'Run in Galaxy' button circled." %}
+{% include image.html file="galaxy_wfh_integration.png" caption="Two-way integration between Galaxy and WorkflowHub" alt="Two screenshots, the first shows the Galaxy workflow import page configured to import from WorkflowHub, the second shows a WorkflowHub workflow page with a 'Run in Galaxy' button circled." %}
 
 The Galaxy Training Network also includes multiple hands-on [RO-Crate tutorials](https://training.galaxyproject.org/training-material/search2?query=ro-crate).
 
@@ -34,7 +34,7 @@ Multiple presenters shared projects that are using RO-Crate, either directly thr
 
 ## EuroScienceGateway final meeting
 
-{% include image.html src="eurosciencegateway.svg" alt="EuroScienceGateway logo" %}
+{% include image.html file="eurosciencegateway.svg" alt="EuroScienceGateway logo" %}
 
 The [EuroScienceGateway](https://eurosciencegateway.eu) project, a 3-year project which funded the development of the RO-Crate features in Galaxy, had its final meeting at this event.
 

@@ -48,7 +48,7 @@ In my browser, I will click around to view different entities within the crate a
 
 Consider the example HTML preview screenshot below.
 
-{% include image.html src="preview-with-issues.png" caption="HTML preview with some issues." alt="RO-Crate HTML preview with issues circled and described in text." border=true %}
+{% include image.html file="preview-with-issues.png" caption="HTML preview with some issues." alt="RO-Crate HTML preview with issues circled and described in text." border=true %}
 
 There are three issues in this preview:
 
@@ -65,7 +65,7 @@ There are three issues in this preview:
 
 Correcting these issues would lead to a preview which looks more like this:
 
-{% include image.html src="preview-without-issues.png" caption="The HTML preview now shows more useful, human readable names." alt="RO-Crate HTML preview with a clear name and description, and human readable names shown for the dataset and publisher." border=true %}
+{% include image.html file="preview-without-issues.png" caption="The HTML preview now shows more useful, human readable names." alt="RO-Crate HTML preview with a clear name and description, and human readable names shown for the dataset and publisher." border=true %}
 
 ## 3. Cross-check with the spec
 
