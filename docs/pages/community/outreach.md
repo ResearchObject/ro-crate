@@ -44,7 +44,20 @@ _Data Science_ **5**(2)
 
 ## Recent publications, presentations, citations
 
+### 2027
+
+Débora Pina, Panna Lukács, Nicolò Giacomini, Rosa M. Badia, Raül Sirvent (2027):  
+[**VeriScience: Exascale-ready Explainability and Debug of Computational Experiments Using Workflow Provenance**](https://doi.org/10.48786/edbt.2027.20).  
+_Proceedings 30th International Conference on Extending Database Technology (EDBT 2027)_, Lille, France, pp. 201–213.  
+<https://doi.org/10.48786/edbt.2027.20>
+
 ### 2026
+
+Nicolò Giacomini, Débora Pina, Rosa M. Badia, Raül Sirvent (2026):  
+[**Interoperable Performance Prediction through Standardized Metadata Capture and Analysis**](https://doi.ieeecomputersociety.org/10.1109/SCW72768.2026.00097).  
+_Proceedings of the SC '26 Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis (WORKS 2026)_, Chicago, IL, USA.  
+<https://doi.ieeecomputersociety.org/10.1109/SCW72768.2026.00097>
+[[slides](https://doi.org/10.5281/zenodo.24827698)]
 
 Goble, C. (2026, October 12). [**The Research Object Odyssey: a journey of technology, community and politics**](https://doi.org/10.5281/zenodo.23324805). Zenodo. 22nd IEEE [International eScience Conference 2026, Naples, Italy](https://www.escience-conference.org/2026/), 2026-09-28 - 2026-10-02.
 
