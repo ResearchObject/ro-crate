@@ -6,4 +6,4 @@ sidebar: blog
 toc: false
 ---
 
-{% include posts.html %}
+{% include blog_posts.html %}
