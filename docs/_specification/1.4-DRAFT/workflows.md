@@ -166,7 +166,9 @@ record the dependency's version on that entity.
 ```
 
 A repository URL without a version generally does not identify the
-source revision used for a particular run.
+source revision used for a particular run. When a required tool is
+tracked in a source repository, its own entity can also record
+`codeRepository` and `version` separately.
 
 ## Workflow diagram/sketch
 
