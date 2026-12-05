@@ -137,6 +137,37 @@ It is possible to indicate _steps_ that are executed as part of an `Computationa
 ```
 
 
+## Recording source versions and dependencies
+
+Use `codeRepository` for the source repository and `version` for the
+release tag or revision used. These are separate from the `@id` of the
+workflow entry point. If you know which version of a software dependency
+was used, link to a separate entity with `softwareRequirements`, and
+record the dependency's version on that entity.
+
+```json
+[
+  {
+    "@id": "workflow/analyze.cwl",
+    "@type": ["File", "SoftwareSourceCode", "ComputationalWorkflow"],
+    "name": "Analyze a CSV file",
+    "codeRepository": "https://code.example.org/analysis",
+    "version": "v1.2.0",
+    "softwareRequirements": {"@id": "#table-tools"}
+  },
+  {
+    "@id": "#table-tools",
+    "@type": "SoftwareApplication",
+    "name": "Table Tools",
+    "url": "https://tools.example.org/tables",
+    "version": "2.4.1"
+  }
+]
+```
+
+A repository URL without a version generally does not identify the
+source revision used for a particular run.
+
 ## Workflow diagram/sketch
 
 It can be beneficial to show a diagram or sketch to explain the script/workflow. This may have been generated from a workflow management system, or drawn manually as a diagram. This diagram MAY be included from the `SoftwareSourceCode` data entity by using `image`, pointing to an [ImageObject] data entity which is [about] the `SoftwareSourceCode`:
