@@ -115,6 +115,7 @@ This example contains both a [File Data Entity](#file-data-entity) and a [Direct
         "Dataset"
       ],
       "name": "Example Dataset",
+      "description": "An illustration and temperature readings for the Glop Pot cave.",
       "datePublished": "2016-02-01",
       "author": "https://orcid.org/0000-0003-4953-0830",
       "license": "CC-BY",
@@ -144,7 +145,7 @@ This example contains both a [File Data Entity](#file-data-entity) and a [Direct
     {
       "@id": "https://orcid.org/0000-0003-4953-0830",
       "@type": "Person",
-      "name": "Michael Lake",
+      "name": "Michael Lake"
     }
   ]
 }
