@@ -265,13 +265,36 @@ the dataset that represents the crate.
       "@type": "File",
       "name": "Measurements table",
       "encodingFormat": "text/csv"
+    },
+    {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "@type": "CreativeWork",
+      "name": "CC0 1.0 Universal"
     }
   ]
 }
 ```
 
-If the dataset instead consists of another crate, see
-[Referencing other RO-Crates](data-entities#referencing-other-ro-crates)
-for how to reference that crate and its own metadata document.
+Another crate can refer to the dataset by its identifier, with an
+explicit link to the detached metadata document where needed:
+
+```json
+[
+  {
+    "@id": "https://data.example.org/measurements/",
+    "@type": "Dataset",
+    "conformsTo": {"@id": "https://w3id.org/ro/crate"},
+    "subjectOf": {"@id": "https://data.example.org/measurements-ro-crate-metadata.json"}
+  },
+  {
+    "@id": "https://data.example.org/measurements-ro-crate-metadata.json",
+    "@type": "CreativeWork",
+    "encodingFormat": "application/ld+json"
+  }
+]
+```
+
+See [Referencing other RO-Crates](data-entities#referencing-other-ro-crates)
+for other reference patterns.
 
 {% include references.liquid %}
