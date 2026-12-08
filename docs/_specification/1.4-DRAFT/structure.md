@@ -233,4 +233,68 @@ The concept of an _RO-Crate Website_ is undefined for a _Detached RO-Crate Packa
 To distribute a _Detached RO-Crate Package_ and optionally to provide an RO-Crate Website, any _Detached RO-Crate Package_ can be saved in a directory (and zipped or otherwise bundled) and will function as an _Attached RO-Crate Package_ with no payload data. See the [appendix on converting from Detached to Attached RO-Crate Package](appendix/relative-uris#converting-from-detached-to-attached-ro-crate-package) for further guidance on this.
 
 
+### Example detached package
+
+This metadata document describes an online dataset and an externally
+hosted CSV file. It can be distributed as `measurements-ro-crate-metadata.json`
+or returned from an API. The descriptor keeps the required
+`ro-crate-metadata.json` identifier in either case. The `about` link identifies
+the dataset that represents the crate.
+
+```json
+{
+  "@context": "https://w3id.org/ro/crate/1.4-DRAFT/context",
+  "@graph": [
+    {
+      "@id": "ro-crate-metadata.json",
+      "@type": "CreativeWork",
+      "conformsTo": {"@id": "https://w3id.org/ro/crate/1.4-DRAFT"},
+      "about": {"@id": "https://data.example.org/measurements/"}
+    },
+    {
+      "@id": "https://data.example.org/measurements/",
+      "@type": "Dataset",
+      "name": "Example measurements",
+      "description": "Tabulated measurements hosted separately from the metadata.",
+      "datePublished": "2026-01-16",
+      "license": {"@id": "https://creativecommons.org/publicdomain/zero/1.0/"},
+      "hasPart": {"@id": "https://data.example.org/files/measurements.csv"}
+    },
+    {
+      "@id": "https://data.example.org/files/measurements.csv",
+      "@type": "File",
+      "name": "Measurements table",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@id": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "@type": "CreativeWork",
+      "name": "CC0 1.0 Universal"
+    }
+  ]
+}
+```
+
+Another crate can refer to the dataset by its identifier, with an
+explicit link to the detached metadata document where needed:
+
+```json
+[
+  {
+    "@id": "https://data.example.org/measurements/",
+    "@type": "Dataset",
+    "conformsTo": {"@id": "https://w3id.org/ro/crate"},
+    "subjectOf": {"@id": "https://data.example.org/measurements-ro-crate-metadata.json"}
+  },
+  {
+    "@id": "https://data.example.org/measurements-ro-crate-metadata.json",
+    "@type": "CreativeWork",
+    "encodingFormat": "application/ld+json"
+  }
+]
+```
+
+See [Referencing other RO-Crates](data-entities#referencing-other-ro-crates)
+for other reference patterns.
+
 {% include references.liquid %}
