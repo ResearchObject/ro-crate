@@ -40,7 +40,7 @@ enable increased accessibility to historical and cultural data through visualisa
 
 TLCMap uses RO-Crate for exporting geographical search results and map layers via the Gazeteer of Historical Australian Places (GHAP) service.
 
- ![Screenshot of GHAP showing a bounding box on a map](assets/img/ghap-screenshot.png)
+ ![Screenshot of GHAP showing a bounding box on a map](images/ghap-screenshot.png)
 
 
 

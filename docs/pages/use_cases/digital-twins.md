@@ -27,7 +27,7 @@ RO-Crate is used to describe digital twins in a number of projects studying eart
 
 ## DT-GEO
 
-<img src="assets/img/dt-geo.png" alt="DT-GEO logo" width="30%">
+<img src="images/dt-geo.png" alt="DT-GEO logo" width="30%">
 
 A Digital Twin for GEOphysical extremes ([DT-GEO](https://dtgeo.eu/project/)) is a European project that aims to analyse and forecast the impact of tsunamis, earthquakes, volcanoes, and anthropogenic seismicity.
 
@@ -47,7 +47,7 @@ The second use will be an integration of RO-Crate in the [EPOS metadata schema](
 
 ## BioDT
 
-<img src="assets/img/biodt.svg" alt="BioDT logo" width="30%">
+<img src="images/biodt.svg" alt="BioDT logo" width="30%">
 
 The Biodiversity Digital Twin ([BioDT](https://biodt.eu)) project provides advanced models for simulation and prediction of biodiversity dynamics. It provides insights and tools for conservation and restoration efforts.
 
@@ -67,7 +67,7 @@ RO-Crate is used in BioDT to create FAIR exports of workflow executions, as well
 
 ## EDITO-Infra
 
-<img src="assets/img/edito-infra.png" alt="EDITO-Infra logo" width="30%" style="background-color: #000;">
+<img src="images/edito-infra.png" alt="EDITO-Infra logo" width="30%" style="background-color: #000;">
 
 The [EDITO-Infra](https://edito-infra.eu) project is building the public infrastructure for the EU Digital Twin of the Ocean (EDITO). EDITO is using the [Autosubmit](autosubmit) workflow manager, which can export [Workflow Run Crates](https://www.researchobject.org/workflow-run-crate/profiles/workflow_run_crate/).
 
@@ -80,7 +80,7 @@ The [EDITO-Infra](https://edito-infra.eu) project is building the public infrast
 
 ## Destination Earth
 
-<img src="assets/img/destine.svg" alt="Destination Earth logo" width="30%">
+<img src="images/destine.svg" alt="Destination Earth logo" width="30%">
 
 Destination Earth ([DestinE](https://destination-earth.eu)) is developing a highly-accurate digital twin of the Earth to model, monitor and simulate natural phenomena, hazards and the related human activities.
 

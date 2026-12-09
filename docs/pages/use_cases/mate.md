@@ -21,7 +21,7 @@ M@TE encapsulates the full model life cycle — from code and input data to outp
 
 To achieve this, M@TE packages models with the RO-Crate standard. Each model is accompanied by structured metadata and references to its components (inputs, outputs, figures, animations, code, authorship). This makes it possible to discover, cite, and reuse computational Earth models at scale.
 
-![M@TE diagram. An RO-Crate is built from contextual entities, model outputs, scripts, and input data. The RO-Crate is hosted on GitHub and published via NCI Australia and given a DOI.](assets/img/MATE-diagram.png)
+![M@TE diagram. An RO-Crate is built from contextual entities, model outputs, scripts, and input data. The RO-Crate is hosted on GitHub and published via NCI Australia and given a DOI.](images/MATE-diagram.png)
 
 ## Examples of M@TE RO-Crates
 

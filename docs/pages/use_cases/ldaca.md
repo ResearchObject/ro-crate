@@ -468,10 +468,10 @@ The structural API described above is used to build discovery and access portals
 The portal/index system us highly configurable to work with differently structured RO-Crate data.
 
 <!--
-![Oni Portal Screencast](../assets/img/ldaca-oni-demo.gif)
+![Oni Portal Screencast](../images/ldaca-oni-demo.gif)
 -->
 
-![Screenshot of LDaCA data portal showing that it contains 38786 Index entries (Collections, Objects, Files and Notebooks)](assets/img/ldaca-screenshot.png)
+![Screenshot of LDaCA data portal showing that it contains 38786 Index entries (Collections, Objects, Files and Notebooks)](images/ldaca-screenshot.png)
 
 *Screenshot of LDaCA data portal showing that it contains 38786 Index entries (Collections, Objects, Files and Notebooks)*
 

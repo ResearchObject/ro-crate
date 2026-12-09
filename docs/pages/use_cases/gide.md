@@ -41,13 +41,13 @@ Furthermore, RO-Crate's extensibility and expressiveness made RO-Crate a technic
 
 ## RO-Crate as a common metadata exchange format
 
-{% include image.html src="assets/img/gide-metadata-export-pipeline.png" caption="foundingGIDE RO-Crate pipeline" alt="BioImage Archive, Image Data Resource and SSBD export RO-Crate to foundingGIDE, which generates JSON for indexing by ElasticSearch, visualised by Astro frontend" border=false %}
+{% include image.html src="images/gide-metadata-export-pipeline.png" caption="foundingGIDE RO-Crate pipeline" alt="BioImage Archive, Image Data Resource and SSBD export RO-Crate to foundingGIDE, which generates JSON for indexing by ElasticSearch, visualised by Astro frontend" border=false %}
 
 foundingGIDE enables researchers to search across heterogeneous image data repositories (BioImage Archive, Image Data Resource and SSBD), by harvesting RO-Crate export of these repositories' metadata, indexing them and listing these in the [GIDE:BioImaging search portal](https://www.gide-project.org/portal). Faceted search is facilitated from the metadata.
 
 Because all the indexed RO-Crates are following the [GIDE RO-Crate profile](https://www.gide-project.org/ro-crate/search/1.0/profile), the user interface is able to give domain-specific filtering and display of the metadata, without exposing their technical implementation.
 
-{% include image.html src="assets/img/gide-search.png" caption="GIDE:BioImaging search portal" alt="Search in GIDE database, making use of faceted browsing to filter on Publisher, Organism, Imaging method, Year Published" border=false %}
+{% include image.html src="images/gide-search.png" caption="GIDE:BioImaging search portal" alt="Search in GIDE database, making use of faceted browsing to filter on Publisher, Organism, Imaging method, Year Published" border=false %}
 
 ## How detached RO-Crates are used in GIDE
 
@@ -55,7 +55,7 @@ Version 1.2 of the RO-Crate specification introduced the _detached RO-Crate_: a 
 
 Each repository exports its catalogue as a set of detached RO-Crates, one per study, using a shared [GIDE RO-Crate profile](https://www.gide-project.org/ro-crate/search/1.0/profile) and JSON-LD context. These are then harvested and validated centrally, combined into a single RDF graph, and used to power downstream applications: a cross-resource search portal, a SPARQL endpoint, and downloadable data snapshots.
 
-{% include image.html src="assets/img/gide-pipeline.png" caption="The technical pipeline of foundingGIDE. A) The flow from harmonized data through RO-Crate to the GIDE-Portal and RDF dumps. B-C) Internal dashboards used for validating data quality. D) A SPARQL interface for querying the RO-Crates as RDF" alt="A diagram showing the technical pipeline of foundingGIDE" border=false %}
+{% include image.html src="images/gide-pipeline.png" caption="The technical pipeline of foundingGIDE. A) The flow from harmonized data through RO-Crate to the GIDE-Portal and RDF dumps. B-C) Internal dashboards used for validating data quality. D) A SPARQL interface for querying the RO-Crates as RDF" alt="A diagram showing the technical pipeline of foundingGIDE" border=false %}
 
 You can read more about the [Biological Imaging in the GIDE Stack](https://founding-gide.eurobioimaging.eu/biological-imaging-gide-stack/).
 
@@ -67,7 +67,7 @@ The profile adopts a two-tier structure. A small **core** of mandatory fields dr
 
 Beyond the core, an **extended** layer — aligned with the [REMBI](https://www.nature.com/articles/s41592-021-01166-8) recommendations — lets resources express richer detail where they have it: biological samples, detailed lab protocols, publications and funding, plus adding information such as dataset size and links to thumbnails.
 
-{% include image.html src="assets/img/gide-ro-crate-simplified.png" caption="Simplified view of the GIDE RO-Crate profile" alt="A set of interconnected components representing the GIDE RO-Crate profile" border=false %}
+{% include image.html src="images/gide-ro-crate-simplified.png" caption="Simplified view of the GIDE RO-Crate profile" alt="A set of interconnected components representing the GIDE RO-Crate profile" border=false %}
 
 ## A pilot in the OME 2024 NGFF Challenge
 
