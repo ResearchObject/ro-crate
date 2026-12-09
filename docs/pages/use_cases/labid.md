@@ -17,7 +17,7 @@ Workflows and workflow runs can be imported and exported from various sources in
 
 LabID takes advantage of the [Workflow RO-Crate](https://about.workflowhub.eu/Workflow-RO-Crate/) and [Workflow Run RO-Crate profiles](https://www.researchobject.org/workflow-run-crate/profiles/) to import workflows from [WorkflowHub](https://workflowhub.eu/), and export workflows and workflow runs to other platforms.
 
-![LabID workflow integration](../../images/labid-screenshot.png)
+![LabID workflow integration]({{ '/images/labid-screenshot.png' | relative_url }})
 
 ## Resources
 * Open-source repositories for the LabID project are [hosted on GitLab](https://gitlab.com/lab-integrated-data).  
