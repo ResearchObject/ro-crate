@@ -47,7 +47,7 @@ For local testing you can use the `--future` option with `jekyll build` or `jeky
 
 ## Why not use Jekyll's [built-in blogging features](https://jekyllrb.com/docs/posts/)?
 
-Jekyll's [posts](https://jekyllrb.com/docs/posts/) feature automates much of what we have manually configured. However, it is very strict about filenames, and will only process Markdown or HTML files with filenames which start with a date (e.g. `2012-09-12-how-to-write-a-blog.md`). As of July 2025, the posts feature does *not* support including images next to the Markdown files (instead they have to go in `assets/img` with all the other website images). 
+Jekyll's [posts](https://jekyllrb.com/docs/posts/) feature automates much of what we have manually configured. However, it is very strict about filenames, and will only process Markdown or HTML files with filenames which start with a date (e.g. `2012-09-12-how-to-write-a-blog.md`). As of July 2025, the posts feature does *not* support including images next to the Markdown files (instead they have to go in `images` with all the other website images). 
 
 Keeping the post and the images together was deemed important to the RO-Crate blog, as it will make it easier to migrate to another website/blog framework should we ever decide to do that. For this reason, we created a custom `_blog` collection which would work with our desired file structure.
 
