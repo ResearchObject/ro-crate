@@ -1,6 +1,6 @@
 ---
 title:  "Advancing Geobiodiversity Research with RO-Crate at Senckenberg"
-author: ["Daniel Bauer"]
+contributors: ["Daniel Bauer"]
 date: 2025-09-01
 related_pages:
     use_cases: [wildlive, digital-twins, workflowhub]

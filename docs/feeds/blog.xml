@@ -6,9 +6,10 @@ title: "Research Object Crate (RO-Crate) | Blog"
 <?xml version="1.0" encoding="utf-8"?>
 <!--This is an Atom feed adapted from https://github.com/jekyll/jekyll-feed/blob/master/lib/jekyll-feed/feed.xml under the MIT license.
 Changes from that source:
-* simplified how the title is set
+* how the title is set
 * removed if/else statements that could adapt the feed according to tags and categories (we don't need this)
-* added a check that hides posts dated in the future (the jekyll-feed gem doesn't do this for non-default collections)
+* added a check that hides posts dated in the future
+* uses ETT contributors properties rather than the default author properties
 -->
 {% if page.xsl %}
   <?xml-stylesheet type="text/xml" href="{{ '/feed.xslt.xml' | absolute_url }}"?>
@@ -22,6 +23,8 @@ Changes from that source:
 
   {% if page.title %}
     <title type="html">{{ page.title | xml_escape }}</title>
+  {% else if site.title %}
+    <title type="html">{{ site.title | xml_escape }} | Blog</title>
   {% endif %}
 
   {% if site.description %}
@@ -56,8 +59,7 @@ Changes from that source:
     </author>
   {% endif %}
 
-  {% assign posts = site.blog | where_exp: "post", "post.layout == 'post'" %}
-  {% assign posts = posts | sort: "date" | reverse %}
+  {%- assign posts = site.blog | sort: "date" | reverse %}
   {% assign posts_limit = site.feed.posts_limit | default: 10 %}
   {% assign current_date = "now" | date: '%s' | integer %}
   {% for post in posts limit: posts_limit %}
@@ -81,21 +83,23 @@ Changes from that source:
         <content type="html" xml:base="{{ post.url | absolute_url | xml_escape }}"><![CDATA[{{ post.content | strip }}]]></content>
       {% endunless %}
 
-      {% assign post_author = post.author | default: post.authors[0] | default: site.author %}
-      {% assign post_author = site.data.authors[post_author] | default: post_author %}
-      {% assign post_author_email = post_author.email | default: nil %}
-      {% assign post_author_uri = post_author.uri | default: nil %}
-      {% assign post_author_name = post_author.name | default: post_author %}
+      {% assign post_authors = post.contributors | default: site.author %}
+      {% for post_author in post_authors %}
+        {% assign post_author = site.data.contributors[post_author] | default: post_author %}
+        {% assign post_author_email = post_author.email | default: nil %}
+        {% assign post_author_uri = post_author.orcid | default: nil %}
+        {% assign post_author_name = post_author.name | default: post_author %}
 
-      <author>
-          <name>{{ post_author_name | default: "" | xml_escape }}</name>
-        {% if post_author_email %}
-          <email>{{ post_author_email | xml_escape }}</email>
-        {% endif %}
-        {% if post_author_uri %}
-          <uri>{{ post_author_uri | xml_escape }}</uri>
-        {% endif %}
-      </author>
+        <author>
+            <name>{{ post_author_name | default: "" | xml_escape }}</name>
+          {% if post_author_email %}
+            <email>{{ post_author_email | xml_escape }}</email>
+          {% endif %}
+          {% if post_author_uri %}
+            <uri>{{ post_author_uri | xml_escape }}</uri>
+          {% endif %}
+        </author>
+      {% endfor %}
 
       {% if post.category %}
         <category term="{{ post.category | xml_escape }}" />
@@ -112,15 +116,6 @@ Changes from that source:
       {% assign post_summary = post.description | default: post.excerpt %}
       {% if post_summary and post_summary != empty %}
         <summary type="html"><![CDATA[{{ post_summary | strip_html | normalize_whitespace }}]]></summary>
-      {% endif %}
-
-      {% assign post_image = post.image.path | default: post.image %}
-      {% if post_image %}
-        {% unless post_image contains "://" %}
-          {% assign post_image = post_image | absolute_url %}
-        {% endunless %}
-        <media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="{{ post_image | xml_escape }}" />
-        <media:content medium="image" url="{{ post_image | xml_escape }}" xmlns:media="http://search.yahoo.com/mrss/" />
       {% endif %}
     </entry>
   {% endfor %}
