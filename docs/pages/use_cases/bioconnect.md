@@ -40,7 +40,7 @@ In addition to the standard RO Crate metadata file, BioConnect RO-Crate packages
 
 To create a data package, a BioConnect user selects a study or set of assays. They are presented with an interface that allows them to customize the package contents, with options to include/exclude specific files, and/or download the source files.
 
-![BioConnect screenshot](../../assets/img/bioconnect-screenshot.png)
+![BioConnect screenshot]({{ '/images/bioconnect-screenshot.png' | relative_url }})
 
 Because BioConnect uses the ISA format for study metadata, the RO-Crate metadata file references ISA schema models as context entities. To support linked data mapping to ISA vocabularies, BioConnect uses an additional [ISA context file](https://github.com/TheJacksonLaboratory/ro-crate-isa-context).
 

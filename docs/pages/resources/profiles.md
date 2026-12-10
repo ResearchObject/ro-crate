@@ -49,7 +49,7 @@ in the RO-Crate paper.
 
 We recommend profiles to be listed in the [RO-Crate Profiles registry](https://profiles.ro-crate.org/). 
 
-[![RO-Crate Profile Portal](assets/img/ro-crate-profile-portal.png)](https://profiles.ro-crate.org/)
+[![RO-Crate Profile Portal](images/ro-crate-profile-portal.png)](https://profiles.ro-crate.org/)
 
 Users of RO-Crate should consider reuse of the existing profiles before deciding to develop their own. 
 

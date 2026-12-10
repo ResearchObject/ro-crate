@@ -33,6 +33,6 @@ LifeMonitor uses RO-Crate as an exchange format for the description of test suit
 
 ## Implementations
 
-![LifeMonitor exchange digram ](https://www.researchobject.org/ro-crate/assets/img/ro-crate-exchange.png)
+{% include image.html file="ro-crate-exchange.png" caption="LifeMonitor exchange digram" alt="LifeMonitor exchange digram: Submit an RO-Crate Workflow to LifeMonitor through WorkflowHub, to have it tested via testing infrastructure. Receive test outcomes via the LifeMonitor API in WorkflowHub." border=false %}
 
 As shown in the above picture, LifeMonitor gets metadata about the workflow, including test suites, from the workflow's RO-Crate, and uses them to communicate with the relevant CI services. Test outcomes are then collected and exposed via a REST API.

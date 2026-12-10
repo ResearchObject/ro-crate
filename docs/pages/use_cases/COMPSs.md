@@ -35,7 +35,7 @@ Provenance information can be useful for a number of things, including Governanc
 
 We have also developed a 'inspect' option in the [PyCOMPSs CLI](https://pypi.org/project/pycompss-cli/) that allows to visualise in a friendly way not only COMPSs generated crates but also the ones generated from different WMSs that follow the Workflow related RO-Crate profiles. This means 'pycompss inspect' is interoperable at least with crates generated with: CWL, nextflow, Galaxy, Autosubmit, WfExS, Streamflow, Snakemake and Sapporo.
 
-![COMPSs with RO-Crate](assets/img/COMPSs-screenshot.png)
+![COMPSs with RO-Crate](images/COMPSs-screenshot.png)
 
 ## Examples of COMPSs RO-Crates
 
