@@ -253,11 +253,11 @@ table.tooltable colgroup col:nth-child(3) {
         padding: 0.75rem;
         margin: 0 0.5rem 0 0.5rem;
 
-        &:hover {
-            background-color: $primary;
-            border: 2px solid $primary;
+        &:hover,
+        &:focus {
+            background-color: $blue-x;
+            border: 2px solid $blue-x;
             color: $black;
-
         }
     }
 
