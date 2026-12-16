@@ -42,7 +42,7 @@ In the simplest form, to describe some data on disk, a file named `ro-crate-meta
 In the example below, a single file `data.csv` is placed with the _RO-Crate Metadata Document_ in a directory named `crate1`:
 
 <figure>
-  <img src="../../assets/img/crate1-folders.svg" alt="Folder listing of crate1, including data.csv and ro-crate-metadata.json" style="max-height: 5em;" />
+  <img src="../../images/crate1-folders.svg" alt="Folder listing of crate1, including data.csv and ro-crate-metadata.json" style="max-height: 5em;" />
   <figcaption>Figure 1: Any folder can be made into an RO-Crate by adding <code>ro-crate-metadata.json</code></figcaption>
 </figure>
 
@@ -128,7 +128,7 @@ The descriptor also indicates via the `about` property which entity in the `@gra
 We can visualise how the above entity references the **RO-Crate Root** as:
 
 <figure>
-  <img src="../../assets/img/introduction-figure-1.png" alt="JSON block with id `ro-crate-metadata.json` has some attributes, `conformsTo` RO-Crate 1.2, and `about` referencing id `./`. An arrow points from the `about` attribute to a second JSON block with id `./`, which contains additional attributes such as name and description." />
+  <img src="../../images/introduction-figure-1.png" alt="JSON block with id `ro-crate-metadata.json` has some attributes, `conformsTo` RO-Crate 1.2, and `about` referencing id `./`. An arrow points from the `about` attribute to a second JSON block with id `./`, which contains additional attributes such as name and description." />
   <figcaption>Figure 2: showing RO-Crate Metadata descriptor's <code>about</code> property pointing at the RO-Crate Root entity with matching <code>@id</code></figcaption>
 </figure>
 
@@ -159,7 +159,7 @@ A main type of resources collected are _data_ -- simplifying, we can consider da
 {% include callout.html type="tip" content="RO-Crates can also contain _data entities_ that are folders and Web resources, as well as non-File-like data like online databases -- see the section on [data entities](data-entities) for more information." %}
 
 <figure id="figure2">
-  <img src="../../assets/img/introduction-figure-2.png" alt="JSON block with id `./` has an array under  `hasPart` listing id `data.csv`. In second JSON block with id `data.csv` we see it is typed `File` and has other properties." />
+  <img src="../../images/introduction-figure-2.png" alt="JSON block with id `./` has an array under  `hasPart` listing id `data.csv`. In second JSON block with id `data.csv` we see it is typed `File` and has other properties." />
   <figcaption>Figure 3: RO-Crate Root entity referencing the data entity with <code>@id</code> identifier <code>data.csv</code></figcaption>
 </figure>
 
@@ -210,7 +210,7 @@ An RO-Crate can be distributed on disk, in packaged format such as a zip file or
 Below is a screenshot from the [preview of the running example](examples/rainfall-1.2.0/ro-crate-preview.html), which was generated using the [ro-crate-html](https://www.npmjs.com/package/ro-crate-html) package:
 
 <figure>
-  <img src="../../assets/img/ro-crate-preview-example.png" alt="Screenshot of RO-Crate HTML preview. The metadata attributes are listed in a table with links to each connected entity, such as the Bureau of Meteorology." />
+  <img src="../../images/ro-crate-preview-example.png" alt="Screenshot of RO-Crate HTML preview. The metadata attributes are listed in a table with links to each connected entity, such as the Bureau of Meteorology." />
   <figcaption>Figure 4: RO-Crate preview of the running example.</figcaption>
 </figure>
 

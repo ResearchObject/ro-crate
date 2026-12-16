@@ -247,7 +247,7 @@ font-family: monospace;
         <dc:date>2023-05-23</dc:date>
         <dc:title>RO-Crate  metadata descriptor</dc:title>
         <dc:language>en</dc:language>
-        <dc:source>https://www.researchobject.org/ro-crate/assets/img/introduction-figure-1.svg</dc:source>
+        <dc:source>https://www.researchobject.org/ro-crate/images/introduction-figure-1.svg</dc:source>
         <dc:rights>
           <cc:Agent>
             <dc:title>© Copyright 2023 The University of Manchester UK</dc:title>

@@ -34,7 +34,20 @@ _Data Science_ **5**(2)
 
 ## Recent publications, presentations, citations
 
+### 2027
+
+Débora Pina, Panna Lukács, Nicolò Giacomini, Rosa M. Badia, Raül Sirvent (2027):  
+[**VeriScience: Exascale-ready Explainability and Debug of Computational Experiments Using Workflow Provenance**](https://doi.org/10.48786/edbt.2027.20).  
+_Proceedings 30th International Conference on Extending Database Technology (EDBT 2027)_, Lille, France, pp. 201–213.  
+<https://doi.org/10.48786/edbt.2027.20>
+
 ### 2026
+
+Nicolò Giacomini, Débora Pina, Rosa M. Badia, Raül Sirvent (2026):  
+[**Interoperable Performance Prediction through Standardized Metadata Capture and Analysis**](https://doi.ieeecomputersociety.org/10.1109/SCW72768.2026.00097).  
+_Proceedings of the SC '26 Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis (WORKS 2026)_, Chicago, IL, USA.  
+<https://doi.ieeecomputersociety.org/10.1109/SCW72768.2026.00097>
+[[slides](https://doi.org/10.5281/zenodo.24827698)]
 
 Goble, C. (2026, October 12). [**The Research Object Odyssey: a journey of technology, community and politics**](https://doi.org/10.5281/zenodo.23324805). Zenodo. 22nd IEEE [International eScience Conference 2026, Naples, Italy](https://www.escience-conference.org/2026/), 2026-09-28 - 2026-10-02.
 
@@ -1467,15 +1480,15 @@ _To suggest an event, either [edit and raise pull request](https://github.com/Re
 The below RO-Crate logos can be used by for application, websites, posters, slides etc. for work that use, implement or support RO-Crate according to the [specification](specification), ideally linking to <https://w3id.org/ro/crate>. To ask permission for any other use, raise an [issue](https://github.com/ResearchObject/ro-crate/issues).
 
 <p style="vertical-align: bottom">
-  <img src="assets/img/ro-crate-w-text.svg" alt="Logo with RO-Crate in small text below, aspect ratio 1:1." style="max-width: 30%; max-height: 5em; vertical-align: middle" /> 
-    [<a href="assets/img/ro-crate-w-text.svg">svg</a>]
-    [<a href="assets/img/ro-crate-w-text.png">png</a>]
-  <img src="assets/img/ro-crate.svg" alt="Logo without text, aspect ratio 1:1" style="margin-left: 1em; max-width: 30%; max-height: 5em; vertical-align: middle" />
-    [<a href="assets/img/ro-crate.svg">svg</a>]
-    [<a href="assets/img/ro-crate.png">png</a>]
+  <img src="images/ro-crate-w-text.svg" alt="Logo with RO-Crate in small text below, aspect ratio 1:1." style="max-width: 30%; max-height: 5em; vertical-align: middle" /> 
+    [<a href="images/ro-crate-w-text.svg">svg</a>]
+    [<a href="images/ro-crate-w-text.png">png</a>]
+  <img src="images/ro-crate.svg" alt="Logo without text, aspect ratio 1:1" style="margin-left: 1em; max-width: 30%; max-height: 5em; vertical-align: middle" />
+    [<a href="images/ro-crate.svg">svg</a>]
+    [<a href="images/ro-crate.png">png</a>]
   <img src="assets/img/ro-crate-wide.svg" alt="Logo next to RO-Crate in large text, aspect ratio 3.3:1" style="margin-left: 1em; max-width: 30%; max-height: 5em; vertical-align: middle" />
     [<a href="assets/img/ro-crate-wide.svg">svg</a>]
     [<a href="assets/img/ro-crate-wide.png">png</a>]
 </p>
 
-For those who regularly do RO-Crate outreach at in-person events, [sticker templates](https://github.com/ResearchObject/ro-crate/tree/main/docs/assets/img/sticker-templates) are also available.
+For those who regularly do RO-Crate outreach at in-person events, [sticker templates](https://github.com/ResearchObject/ro-crate/tree/main/docs/images/sticker-templates) are also available.

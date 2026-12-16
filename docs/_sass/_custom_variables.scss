@@ -16,6 +16,8 @@ $sidebar-lvl3-bg: transparent;
 $sidebar-lvl3-color: $dark;
 $sidebar-bg-active: $light;
 $sidebar-color-active: $dark;
+// Applied on ::after pseudoelement
+$sidebar-link-bg-active:rgba($primary, 0.20) !important;
 
 /*-----TOC-----*/
 $toc-bg: $light;
