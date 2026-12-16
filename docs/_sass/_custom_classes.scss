@@ -156,8 +156,19 @@ table.tooltable colgroup col:nth-child(3) {
         position: relative;
     }
 
+    // ensure description column is always a reasonable width
+    .card-body {
+        min-width: 70%;
+    }
+
+    // prevent the other column going outside of the containing div
+    .navigation-tile-side {
+        max-width: 30%;
+    }
+
+    // prevent the images going outside of their column
     .page-img-sm {
-        max-width: 10em;
+        max-width: 100%;
     }
 }
 
