@@ -15,6 +15,16 @@ _blog/
 
 All images or other supplementary files related to the post should be included in the same folder.
 
+### Images - special behaviour
+
+The RO-Crate blog has special behaviour for images compared to the blog in the base ETT theme.
+
+In the base ETT theme, all images are kept in the `/images/` folder, including blog images. We keep images next to the blog posts instead - this is intended to keep posts "self-contained" and to make it easier to contribute without having to deal with the rest of the website structure.
+
+In order to support this behaviour, `_includes/image.html` is customized. When using this include:
+* if calling from a blog post page, the value of `file` should be the path relative to the blog post Markdown file
+* otherwise, the value of `file` should be the path relative to the `/images/` folder
+
 ### Multiple posts on the same day?
 
 This structure won't work as well if multiple posts are to be published on the same day - while you could add `a`, `b` etc to the folder names to differentiate them, Jekyll will sort the posts based on title if it can't sort them by date (so the order might not match the intention). 
