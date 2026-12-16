@@ -1,0 +1,16 @@
+# List of contributors
+#
+# reference maintainers/contributors by their name used in contributors metadata section on the pages.
+# Extra metadata that is possible to add:
+# Full Name:
+#    git: github id
+#    email: email address
+#    orcid: orcid id
+#    role: the role of the contributor
+#    affiliation: affiliation or ["affiliation 1", "affiliation 2"]
+#    image_url: absolute path to image (default image from github)
+
+Eli Chadwick:
+    git: elichad
+    orcid: 0000-0002-0035-6475
+    affiliation: ["The University of Manchester", "ELIXIR-UK"]

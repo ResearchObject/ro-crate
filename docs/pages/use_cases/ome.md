@@ -3,7 +3,7 @@ page_id: ome
 title: Open Microscopy Environment
 description: OME is a consortium producing open-source software and format standards for microscopy data. It uses RO-Crate as part of its system for transfering data between OMERO servers, as well as for producing self-documenting data in OME-Zarr, a next-generation file-format (NGFF) standard.
 url: https://www.openmicroscopy.org/
-image: ome.svg
+page_img: ome.svg
 domains: [biology,biomedical_science,medicine] # should match item(s) in pages/domains
 tasks: [data_handling, manage_data] # should match item(s) in pages/tasks
 roles: [researcher, repository_manager, data_steward] # should match item(s) in pages/roles
@@ -24,13 +24,6 @@ roles: [researcher, repository_manager, data_steward] # should match item(s) in 
    See the License for the specific language governing permissions and
    limitations under the License.
 -->
-
-# Open Microscopy Environment
-
-<a href="https://www.openmicroscopy.org/">
-<img src="assets/img/ome.svg" alt="Open Microscopy Environment logo" width="30%">
-</a>
-
 
 
 The [Open Microscopy Environment](https://www.openmicroscopy.org/) (OME) is a consortium producing open-source software and format standards for microscopy data since 2005. 
@@ -127,7 +120,7 @@ Here is one example of RO-Crate compliant JSON file generated:
 
 Of note, while the `ro-crate-metadata.json` file is not part of the OME-Zarr v.0.5 specification, the [NGFF validator tool](https://ome.github.io/ome-ngff-validator/?source=https://dmss3gw.riken.jp/ssbd/zarr/v0.5/2b9f8ab8-5e53-434e-bb08-89e54c232ad8.zarr) detects and validates RO-Crate metadata, demonstrating the compatibility of Zarr objects with RO-Crate. 
 
-[![The OME NGFF Validator showing an OME-Zarr file with a valid RO-Crate](../../assets/img/ome-validator-screenshot.png)](https://ome.github.io/ome-ngff-validator/?source=https://radosgw.public.os.wwu.de/n4bi-fzj/ome2024-ngff-challenge/1micron_reconstructions_VOI2.zarr)
+{% include image.html file="ome-validator-screenshot.png" alt="The OME NGFF Validator showing an OME-Zarr file with a valid RO-Crate" url="https://ome.github.io/ome-ngff-validator/?source=https://radosgw.public.os.wwu.de/n4bi-fzj/ome2024-ngff-challenge/1micron_reconstructions_VOI2.zarr" %}
 
 ## Resources
 

@@ -1,6 +1,6 @@
 ---
 title:  "Introducing the RO-Crate blog"
-author: ["Eli Chadwick"]
+contributors: ["Eli Chadwick"]
 date: 2025-08-04
 ---
 

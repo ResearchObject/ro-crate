@@ -1,8 +1,38 @@
-<figure class="image">
-  <img src="{{ include.src }}" alt="{{ include.alt }}" style="max-width:90%" 
-  {% if include.border %}
-  class="border border-dark"
-  {% endif %}
-  >
-  <figcaption>{{ include.caption }}</figcaption>
+{%- comment -%}
+Figure with caption. Adapted from ETT 7.0.0.
+Accepts the parameters of the Elixir Toolkit Theme image.html:
+    * file (customised: this is usually relative to /images/, 
+        but if the page is a blog post, this is instead relative to the current directory) 
+    * url
+    * click
+    * inline
+    * class
+    * max-width
+    * alt
+    * caption
+and additional custom parameter:
+    * border (adds a black border, good for screenshots).
+{%- endcomment -%}
+{%- if page.layout == "blog_post" %}
+{%- assign file_url = include.file %}
+{%- else %}
+{%- assign file_url = "/images/" | append: include.file | relative_url %}
+{%- endif %}
+<figure class="{% if include.inline == true %}my-0{% else %}my-4{%- endif %} {% if include.class %}{{include.class}}{%- endif %}" {% if include.max-width %}style="max-width:{{include.max-width}}"{% endif %}>
+    {%- if include.url %}
+    <a target="_blank" rel="noopener" href="{{include.url}}">
+    {%- elsif include.click == true %}
+    <a target="_blank" rel="noopener noreferrer" href="{{file_url}}">
+    {%- endif %}
+    <img src="{{file_url}}" alt="{{include.alt}}" class="figure-img img-fluid rounded{% if include.border %} border border-dark{% endif %}"/>
+    {%- if include.url or include.click == true %}
+    </a>
+    {%- endif %}
+    {%- if include.caption %}
+    <figcaption class="figure-caption">
+    {{ include.caption | markdownify }}
+    </figcaption>
+    {%- endif %}
+{%- if include.inline != true %}
 </figure>
+{%- endif %}

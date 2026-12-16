@@ -1,5 +1,5 @@
 ---
-title: Profiles
+title: RO-Crate Profiles
 sidebar: resources
 ---
 
@@ -19,17 +19,6 @@ sidebar: resources
    See the License for the specific language governing permissions and
    limitations under the License.
 -->
-
-# RO-Crate Profiles
-
-{: .no_toc }
-
-## Table of contents
-
-{: .no_toc .text-delta }
-
-1. TOC 
-{:toc}
 
 While RO-Crates can be considered general-purpose containers of arbitrary data and open-ended
 metadata, in practical use within a particular domain, application or framework, it will be
@@ -60,7 +49,7 @@ in the RO-Crate paper.
 
 We recommend profiles to be listed in the [RO-Crate Profiles registry](https://profiles.ro-crate.org/). 
 
-[![RO-Crate Profile Portal](assets/img/ro-crate-profile-portal.png)](https://profiles.ro-crate.org/)
+[![RO-Crate Profile Portal](images/ro-crate-profile-portal.png)](https://profiles.ro-crate.org/)
 
 Users of RO-Crate should consider reuse of the existing profiles before deciding to develop their own. 
 

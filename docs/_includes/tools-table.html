@@ -1,4 +1,4 @@
-{%- assign tools = include.tools | default: site.data.tools_list | sort_natural: "name" %}
+{%- assign tools = include.tools | default: site.data.tool_and_resource_list | sort_natural: "name" %}
 <!-- include with tags=true to show each tool's domains, tasks and roles as labels linking to their pages -->
 {%- if include.tags %}
 {%- assign tag_types = "domains,tasks,roles" | split: "," %}
@@ -8,11 +8,6 @@
 {%- endif %}
 <div class="table-responsive mt-3">
   <table class="tooltable table display">
-    <colgroup>
-      <col width="25%">
-      <col width="65%">
-      <col width="10%">
-    </colgroup>
     <thead>
       <tr class="text-nowrap">
         <th>Tool</th>

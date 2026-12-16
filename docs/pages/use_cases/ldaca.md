@@ -5,7 +5,7 @@ redirect_from:
 title: Language Data Commons of Australia
 description: LDaCA uses RO-Crate as an interchange and archive format for language data, and is providing data discovery portals and API access to data using RO-Crate-centric APIs.
 url: https://www.ldaca.edu.au/
-image: ldaca.png
+page_img: ldaca.png
 domains: [language_text]
 tasks: [compliance, data_handling, manage_data, software_development]
 roles: [compliance_officer, data_analyst,  information_architect, managerial,  software_developer]
@@ -26,9 +26,6 @@ roles: [compliance_officer, data_analyst,  information_architect, managerial,  s
    See the License for the specific language governing permissions and
    limitations under the License.
 -->
-
-# Language Data Commons of Australia Program
-
 
 [LDaCA](https://www.ldaca.edu.au/) uses RO-Crate as an interchange and archive format for language data, and is providing data discovery portals and API access to data using RO-Crate-centric APIs.
 The LDaCA Program architecture consists of a set of modular services; data preservation/archiving, APIs for delivery, access control and a discovery portal for data and analysis tools as well as automated container-based notebook environments to run analytics via the Australian Text Analytics Platform (which is a component of the broader program). 
@@ -471,10 +468,10 @@ The structural API described above is used to build discovery and access portals
 The portal/index system us highly configurable to work with differently structured RO-Crate data.
 
 <!--
-![Oni Portal Screencast](../assets/img/ldaca-oni-demo.gif)
+![Oni Portal Screencast](../images/ldaca-oni-demo.gif)
 -->
 
-![Screenshot of LDaCA data portal showing that it contains 38786 Index entries (Collections, Objects, Files and Notebooks)](assets/img/ldaca-screenshot.png)
+![Screenshot of LDaCA data portal showing that it contains 38786 Index entries (Collections, Objects, Files and Notebooks)](images/ldaca-screenshot.png)
 
 *Screenshot of LDaCA data portal showing that it contains 38786 Index entries (Collections, Objects, Files and Notebooks)*
 

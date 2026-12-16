@@ -5,15 +5,12 @@ redirect_from:
 title: ROHub
 description: ROHub is a solution for the storage, lifecycle management and preservation of scientific work and operational processes via research objects. It makes these resources available to others, allows to publish and release them through a DOI, and allows to discover and reuse pre-existing scientific knowledge.
 url: https://www.rohub.org/
-image: ro_hub.svg
+page_img: ro_hub.svg
 domains: [earth_science, ecology]
 tasks: [conduct_research, manage_data]
 roles: [information_architect, managerial, researcher, repository_manager]
 ---
 
-# ROHub
-
-[![ROHub logo](assets/img/ro_hub.svg)](https://reliance.rohub.org/)
 
 [ROHub](https://reliance.rohub.org/) (Research Object Hub), one of [EOSC](https://eosc.eu/) research enabling services, is a holistic solution for the storage, lifecycle management and preservation of scientific work and operational processes via research objects. It makes these resources available to others, allows to publish and release them through a DOI, and allows to discover and reuse pre-existing scientific knowledge. 
 
@@ -25,7 +22,7 @@ Additionally, as part of [RELIANCE project](https://www.reliance-project.eu/), R
 
 ROHub functionalities can be used via the [Web portal](https://reliance.rohub.org/) and via the provided [Python library](https://reliance-eosc.github.io/ROHUB-API_documentation/html/).
 
-{% include image.html src="assets/img/rohub-screenshot.png" caption="ROHub screenshot, export to publication service B2SHare with DOI" alt="The ROHub interface, showing steps for research object quality at the top with 'Basic information' step selected. A form shows the research object title, description, and choices for which publication service to use and whether to create a DOI" %}
+{% include image.html file="rohub-screenshot.png" caption="ROHub screenshot, export to publication service B2SHare with DOI" alt="The ROHub interface, showing steps for research object quality at the top with 'Basic information' step selected. A form shows the research object title, description, and choices for which publication service to use and whether to create a DOI" %}
 
 
 ## RO-Crate in ROHub API

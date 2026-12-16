@@ -3,7 +3,7 @@ page_id: COMPSs
 title: COMPSs
 description: The COMPSs programming model is able to record Workflow Provenance in RO-Crate format, for governance and reproducibility of computational experiments
 url: https://compss.bsc.es/
-image: COMPSs.png
+page_img: COMPSs.png
 domains: [informatics] # should match item(s) in pages/domains
 tasks: [conduct_research, curation, data_handling, software_development] # should match item(s) in pages/tasks
 roles: [information_architect, researcher, software_developer] # should match item(s) in pages/roles
@@ -25,10 +25,6 @@ roles: [information_architect, researcher, software_developer] # should match it
    limitations under the License.
 -->
 
-# COMPSs
-
-[![COMPSs logo](assets/img/COMPSs.png)](https://compss.bsc.es/)
-
 COMP Superscalar ([COMPSs](https://compss.bsc.es/)) is a task-based programming model which aims to ease the development of applications for distributed infrastructures, such as large High-Performance Clusters (HPC), Clouds and Container managed clusters. PyCOMPSs is the Python binding of COMPSs.
 
 COMPSs provides a programming interface for the development of applications in Python/Java/C/C++/R, a runtime system that exploits the inherent parallelism of applications at execution time, and a rich ecosystem for the operation, monitoring, performance evaluation and integration with Jupyter/Jupyterlab.
@@ -39,7 +35,7 @@ Provenance information can be useful for a number of things, including Governanc
 
 We have also developed a 'inspect' option in the [PyCOMPSs CLI](https://pypi.org/project/pycompss-cli/) that allows to visualise in a friendly way not only COMPSs generated crates but also the ones generated from different WMSs that follow the Workflow related RO-Crate profiles. This means 'pycompss inspect' is interoperable at least with crates generated with: CWL, nextflow, Galaxy, Autosubmit, WfExS, Streamflow, Snakemake and Sapporo.
 
-![COMPSs with RO-Crate](assets/img/COMPSs-screenshot.png)
+![COMPSs with RO-Crate](images/COMPSs-screenshot.png)
 
 ## Examples of COMPSs RO-Crates
 

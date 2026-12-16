@@ -422,7 +422,14 @@
   status: alpha
   url: https://github.com/stain/ro-crate-skills
   roles: [software_developer, researcher, data_steward]
-  tasks: [software_development, conduct_research, data_handling, manage_data, curation]
+  tasks:
+    [
+      software_development,
+      conduct_research,
+      data_handling,
+      manage_data,
+      curation,
+    ]
 
 - name: chaos2crate
   description: A browser app that turns a local folder of resources into an RO-Crate — reading the folder and writing back RO-Crate Metadata file and Excel spreadsheet
@@ -914,7 +921,16 @@
   url: https://galaxyproject.org/
   roles: [researcher, data_analyst, trainer]
   tasks: [conduct_research, training]
-  domains: [omics, biology, biomedical_science, chemistry, earth_science, ecology, medicine]
+  domains:
+    [
+      omics,
+      biology,
+      biomedical_science,
+      chemistry,
+      earth_science,
+      ecology,
+      medicine,
+    ]
   subitems:
     - name: Galaxy (source code)
       url: https://github.com/galaxyproject/galaxy

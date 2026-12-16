@@ -1,5 +1,5 @@
 ---
-title: Outreach and Publications
+title: RO-Crate Outreach and Publications
 description: Recent publications, presentations, and citations of RO-Crate
 ---
 <!--
@@ -18,16 +18,6 @@ description: Recent publications, presentations, and citations of RO-Crate
    See the License for the specific language governing permissions and
    limitations under the License.   
 -->
-
-# RO-Crate Outreach and Publications 
-{: .no_toc }
-
-
-## Table of contents
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
 
 _Feel free to add to this page, either [edit and raise pull request](https://github.com/ResearchObject/ro-crate/blob/main/docs/pages/community/outreach.md) or [raise issue](https://github.com/ResearchObject/ro-crate/issues/new?assignees=&labels=bug&template=bug_report.md&title=) using your GitHub account._
 
@@ -1490,15 +1480,15 @@ _To suggest an event, either [edit and raise pull request](https://github.com/Re
 The below RO-Crate logos can be used by for application, websites, posters, slides etc. for work that use, implement or support RO-Crate according to the [specification](specification), ideally linking to <https://w3id.org/ro/crate>. To ask permission for any other use, raise an [issue](https://github.com/ResearchObject/ro-crate/issues).
 
 <p style="vertical-align: bottom">
-  <img src="assets/img/ro-crate-w-text.svg" alt="Logo with RO-Crate in small text below, aspect ratio 1:1." style="max-width: 30%; max-height: 5em; vertical-align: middle" /> 
-    [<a href="assets/img/ro-crate-w-text.svg">svg</a>]
-    [<a href="assets/img/ro-crate-w-text.png">png</a>]
-  <img src="assets/img/ro-crate.svg" alt="Logo without text, aspect ratio 1:1" style="margin-left: 1em; max-width: 30%; max-height: 5em; vertical-align: middle" />
-    [<a href="assets/img/ro-crate.svg">svg</a>]
-    [<a href="assets/img/ro-crate.png">png</a>]
+  <img src="images/ro-crate-w-text.svg" alt="Logo with RO-Crate in small text below, aspect ratio 1:1." style="max-width: 30%; max-height: 5em; vertical-align: middle" /> 
+    [<a href="images/ro-crate-w-text.svg">svg</a>]
+    [<a href="images/ro-crate-w-text.png">png</a>]
+  <img src="images/ro-crate.svg" alt="Logo without text, aspect ratio 1:1" style="margin-left: 1em; max-width: 30%; max-height: 5em; vertical-align: middle" />
+    [<a href="images/ro-crate.svg">svg</a>]
+    [<a href="images/ro-crate.png">png</a>]
   <img src="assets/img/ro-crate-wide.svg" alt="Logo next to RO-Crate in large text, aspect ratio 3.3:1" style="margin-left: 1em; max-width: 30%; max-height: 5em; vertical-align: middle" />
     [<a href="assets/img/ro-crate-wide.svg">svg</a>]
     [<a href="assets/img/ro-crate-wide.png">png</a>]
 </p>
 
-For those who regularly do RO-Crate outreach at in-person events, [sticker templates](https://github.com/ResearchObject/ro-crate/tree/main/docs/assets/img/sticker-templates) are also available.
+For those who regularly do RO-Crate outreach at in-person events, [sticker templates](https://github.com/ResearchObject/ro-crate/tree/main/docs/images/sticker-templates) are also available.
