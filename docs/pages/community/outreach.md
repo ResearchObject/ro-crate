@@ -43,6 +43,12 @@ _Proceedings 30th International Conference on Extending Database Technology (EDB
 
 ### 2026
 
+Eli Chadwick, Laurent Thomas, Raul Palma, Anne Fouilloux, Paul Slavin (2026):
+**RO-Crate info session for EOSC**
+Zoom webinar hosted by University of Manchester, 2026-12-01.
+[[video recording](https://youtu.be/3rMbuJWgpwU?si=9fbaJd6Fgii9xRfG)]
+[[slides](https://doi.org/10.5281/zenodo.25332765)]
+
 Nicolò Giacomini, Débora Pina, Rosa M. Badia, Raül Sirvent (2026):  
 [**Interoperable Performance Prediction through Standardized Metadata Capture and Analysis**](https://doi.ieeecomputersociety.org/10.1109/SCW72768.2026.00097).  
 _Proceedings of the SC '26 Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis (WORKS 2026)_, Chicago, IL, USA.  
