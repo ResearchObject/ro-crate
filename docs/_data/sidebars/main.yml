@@ -54,6 +54,8 @@ subitems:
       url: /nf-prov
     - title: Open Microscopy Environment
       url: /ome
+    - title: openBIS
+      url: /openbis
     - title: PARADISEC
       url: /paradisec
     - title: PILARS
